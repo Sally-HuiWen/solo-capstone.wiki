@@ -1,3 +1,4 @@
+![my capstone schema](https://dbdiagram.io/d/668c59159939893dae607293)
 Table users {
   id integer [primary key]
   firstName varchar(255) [not null]
