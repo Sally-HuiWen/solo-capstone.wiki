@@ -1,5 +1,7 @@
 
-![Screenshot 2024-07-09 at 6 32 17 AM](https://github.com/Sally-HuiWen/solo-capstone/assets/155256383/01f11eb6-50d5-4d26-a9b7-1fdec12dc636)
+![Screenshot 2024-07-09 at 6 44 00 AM](https://github.com/Sally-HuiWen/solo-capstone/assets/155256383/16c0c2b0-93b6-4fb1-b617-7f71eec3a9da)
+
+
 
 Table users {
   id integer [primary key]
