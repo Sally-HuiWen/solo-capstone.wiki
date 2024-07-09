@@ -1,4 +1,6 @@
-![my capstone schema](https://dbdiagram.io/d/668c59159939893dae607293)
+
+![Screenshot 2024-07-09 at 6 32 17 AM](https://github.com/Sally-HuiWen/solo-capstone/assets/155256383/01f11eb6-50d5-4d26-a9b7-1fdec12dc636)
+
 Table users {
   id integer [primary key]
   firstName varchar(255) [not null]
