@@ -1,66 +1,50 @@
 
-![Screenshot 2024-07-09 at 6 44 00 AM](https://github.com/Sally-HuiWen/solo-capstone/assets/155256383/16c0c2b0-93b6-4fb1-b617-7f71eec3a9da)
-
-
-
+![bundle-of-joy-schema](https://github.com/user-attachments/assets/ee754f94-c5a2-4ea1-9bc2-1a04badb0cb6)
 Table users {
   id integer [primary key]
-  firstName varchar(255) [not null]
-  lastName varchar(255) [not null]
   username varchar(50) [not null, unique]
-  hashedPassword varchar [not null]
-  email varchar [not null, unique]
+  first_name varchar(255) [not null]
+  last_name varchar(255) [not null]
+  email varchar(255) [not null, unique]
+  hashed_password varchar(255) [not null]
+  user_image_url varchar(2000) [null]
 }
 
 Table kids {
   id integer [primary key]
-  user_id integer [ref: > users.id]//many-to-one
+  user_id integer [ref: > users.id]
   name varchar(255) [not null]
-  birthday date [not null]
+  birth_date date [not null]
   relationship varchar(50) [not null]
+  kid_image_url varchar(2000) [null]
 }
 
 Table daily_logs {
   id integer [primary key]
-  kid_id integer [ref: > kids.id]//many-to-one
+  kid_id integer [ref: > kids.id]
+  title varchar(50) [not null]
   content varchar(2000) [not null]
-  created_at date [not null]
+  image_url varchar(2000) [not null]
+  created_at datetime [not null ]
 }
 
-Table daliy_log_images {
-  id integer [primary key]
-  daily_log_id integer [ref: > daily_logs.id]//many-to-one
-  url varchar(2000)
-  preview boolean [not null, default: false]
-}
-
-Table friends {
+Table friendships {
     id integer [primary key]
-    user_id integer  [not null, ref: > users.id]//many-to-many
-    friend_id integer [not null, ref: > users.id]//many-to-many
+    user_id integer  [not null, ref: > users.id]
+    friend_id integer [not null, ref: > users.id]
     status varchar(10) [not null] //'pending', 'accepted', 'declined'
-}
-
-Table comments {
-  id integer [primary key]
-  user_id integer [ref: > users.id]//many-to-one
-  daily_logs_id integer [ref: > daily_logs.id]//many-to-one
-  comment varchar(255) [not null]
-  created_at date [not null]
-}
-
-Table development_records {
-  id integer [primary key]
-  kid_id integer [ref: > kids.id]//many-to-one
-  height decimal [not null]
-  weight decimal [not null]
-  created_at date [not null]
 }
 
 Table likes {
   id integer [primary key]
-  user_id integer [ref: > users.id]//many-to-many
-  daily_log_id integer [ref: > daily_logs.id]//many-to-many
+  user_id integer [ref: > users.id]
+  daily_log_id integer [ref: > daily_logs.id]
 }
 
-
+Table comments {
+  id integer [primary key]
+  user_id integer [ref: > users.id]
+  daily_logs_id integer [ref: > daily_logs.id]
+  comment varchar(255) [not null]
+  created_at datetime [not null]
+}
