@@ -147,43 +147,38 @@
 
 ### Click to like
 
-* As a logged in user who has friends, I want to be able to leave a comment on my own daily_logs and friends' daily_logs.
+* As a logged in user who has friends, I want to be able to like daily_logs that I posted or my friends posted
   * When I'm on the `/kids/:kidId/dailyLogs` page:
-    * I can create and submit a new comment on a specific daily_log
-      * So that I can share my thoughts and interact with my friends.
+    * I can click 'Like' to like daily_logs
+      * So that I can like my own posts or my friend's posts
+
+* As a logged in user who has friends, I want to be able to like of a specific daily_log that I posted or my friends posted.
+  * When I'm on the `/dailyLogs/:dailyLogId` page:
+    * I can click 'Like' to like the specific daily_log
+      * So that I can like my own post or my friend's post
 
 ### Click to unlike
 
-* As a logged in user, I want to be able to view comments of daily_logs that I posted or my friends posted.
+* As a logged in user who has friends, I want to be able to unlike daily_logs that I posted or my friends posted
   * When I'm on the `/kids/:kidId/dailyLogs` page:
-    * I can view the comments for daily_logs.
+    * I can click 'Like' to unlike daily_logs that I have liked
+      * So that I can unlike my own posts or my friend's posts
 
-* As a logged in user, I want to be able to view comments of a specific daily_log that I posted or my friends posted.
+* As a logged in user who has friends, I want to be able to unlike of a specific daily_log that I posted or my friends posted.
   * When I'm on the `/dailyLogs/:dailyLogId` page:
-    * I can view the comments for the specific daily_log.
+    * I can click 'Like' to unlike the specific daily_log that I have liked
+     * So that I can unlike my own post or my friend's post
 
 ### View likes
-* As a logged in user who has commented the daily_logs that I posted or my friends posted, I want to be able to update my comments.
+* As a logged in user, I want to be able to view likes on daily_logs that I posted and my friends' posted.
   * When I'm on the `kids/:kidId/dailyLogs` page:
-    * I can click "Edit" to make permanent changes to the comment I have commented
-      * So that I can change my comment.
+    * I can view if I liked daily_logs that I posted or my friend posted or not and How many people and who liked those daily_logs
+      * So that I can like or unlike daily_logs and know how popular are the daily_logs
 
-* As a logged in user who has commented on a specific daily_log that I posted or my friends posted, I want to be able to update my comments.
+* As a logged in user, I want to be able to view likes on a specific daily_log that I posted and my friends' posted.
   * When I'm on the `/dailyLogs/:dailyLogId` page:
-    * I can click "Edit" to make permanent changes to the comment I have commented
-      * So that I can change my comment.
-
-### Deleting Comments  for daily_logs
-* As a logged in user who has commented the daily_logs, I want to be able to delete my comments.
-  * When I'm on the `kids/:kidId/dailyLogs` page:
-     * I can click "Delete" to permanently delete the comment I have commented.
-      * So that when I regret what I said.
-
-* As a logged in user who has commented on a specific daily_log, I want to be able to delete my comments.
-  * When I'm on the `/dailyLogs/:dailyLogId` page:
-     * I can click "Delete" to permanently delete the comment I have commented.
-      * So that when I regret what I said.
-
+    * I can view if I liked the daily_log that I posted or my friend posted or not and How many people and who liked the daily_log
+      * So that I can like or unlike the daily_log and know how popular is the daily_log.
 
 ## 5. Comments
 
@@ -194,7 +189,7 @@
     * I can create and submit a new comment on a specific daily_log
       * So that I can share my thoughts and interact with my friends.
 
-### Viewing Comments  for a daily_log
+### Viewing Comments for a daily_log
 
 * As a logged in user, I want to be able to view comments of daily_logs that I posted or my friends posted.
   * When I'm on the `/kids/:kidId/dailyLogs` page:
