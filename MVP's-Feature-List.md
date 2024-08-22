@@ -25,10 +25,12 @@ Bundle of Joy is a website for users to record and share their kids' growth and 
 * Logged In users should be able to update daily_logs of their own kids.
 * Logged In users should be able to delete daily_logs of their own kids.
 
-## 4. Friends
+## 4. Friendships
 * Logged In users should be able to add friends(send a friend request)
 * Logged In user should be able to see their friends
+* Logged In user should be able to see friend requests that they received.
 * Logged In users should be able to update their friends(accept or deny a friend request)
+* Logged In users should be able to cancel the friend requests that they send and got declined.
 * Logged In users should be able to delete their friends
 
 ## 5. Likes
