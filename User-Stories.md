@@ -143,6 +143,48 @@
      * I can click "Cancel Request" to cancel a friend request that got denied by other user
       * So that when I cancel the friendship.
 
+## 4. Likes
+
+### Click to like
+
+* As a logged in user who has friends, I want to be able to leave a comment on my own daily_logs and friends' daily_logs.
+  * When I'm on the `/kids/:kidId/dailyLogs` page:
+    * I can create and submit a new comment on a specific daily_log
+      * So that I can share my thoughts and interact with my friends.
+
+### Click to unlike
+
+* As a logged in user, I want to be able to view comments of daily_logs that I posted or my friends posted.
+  * When I'm on the `/kids/:kidId/dailyLogs` page:
+    * I can view the comments for daily_logs.
+
+* As a logged in user, I want to be able to view comments of a specific daily_log that I posted or my friends posted.
+  * When I'm on the `/dailyLogs/:dailyLogId` page:
+    * I can view the comments for the specific daily_log.
+
+### View likes
+* As a logged in user who has commented the daily_logs that I posted or my friends posted, I want to be able to update my comments.
+  * When I'm on the `kids/:kidId/dailyLogs` page:
+    * I can click "Edit" to make permanent changes to the comment I have commented
+      * So that I can change my comment.
+
+* As a logged in user who has commented on a specific daily_log that I posted or my friends posted, I want to be able to update my comments.
+  * When I'm on the `/dailyLogs/:dailyLogId` page:
+    * I can click "Edit" to make permanent changes to the comment I have commented
+      * So that I can change my comment.
+
+### Deleting Comments  for daily_logs
+* As a logged in user who has commented the daily_logs, I want to be able to delete my comments.
+  * When I'm on the `kids/:kidId/dailyLogs` page:
+     * I can click "Delete" to permanently delete the comment I have commented.
+      * So that when I regret what I said.
+
+* As a logged in user who has commented on a specific daily_log, I want to be able to delete my comments.
+  * When I'm on the `/dailyLogs/:dailyLogId` page:
+     * I can click "Delete" to permanently delete the comment I have commented.
+      * So that when I regret what I said.
+
+
 ## 5. Comments
 
 ### Leave Comments 
